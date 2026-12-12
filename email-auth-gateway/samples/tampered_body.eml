@@ -1,0 +1,20 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=example-corp.com;
+ i=@example-corp.com; q=dns/txt; s=selector1; t=1796131306; h=from : to
+ : subject : date : message-id;
+ bh=PArUKk1dBOzRh3ujh+XmEpGnYMj/7YXvzgQ9TCST+34=;
+ b=M/kn7zhtaRJOW8avPY7Ir7grIXnf1Wyc4jDaPPE/DQ2g7EikMSRCSLnPLS9rU42fR6CH8
+ hFCvcTZ07HO40fh8+rO7Z9JOF4Eee7Nbv4mVyKbJ9hHqdvkcWhm8RgaTqbr/wnxmXZlJCnT
+ +D8e/elM689Qe3Pe7wTYGrRiSrD10C5xDgvyRA9PD110qo8F1niVdIxqFRC2jjt/tzNDtEY
+ 4CmjVN9wNjltGHBZIxKoJRUqAhU59oJ9pC3ovnH1NTNodKtJ2+zEyetXT2MKVPcTN6ZRrAL
+ LGFoibqqYEEMdrwDaA70XPuXx0ZQOm0/0HqdqM29MjUZ4QivnMLx+dIdjudw==
+Return-Path: <billing@example-corp.com>
+Received: from relay.hijacked.net (relay.hijacked.net [198.18.0.55]) by mx.receiver.org with ESMTP; Mon, 01 Dec 2026 12:10:00 +0000
+From: Billing <billing@example-corp.com>
+To: client@customer.io
+Subject: Invoice #4092
+Date: Tue, 01 Dec 2026 13:21:46 -0000
+Message-ID: <179613130645.15844.7449970100689327057@example-corp.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Your invoice total is $99,200.00 due on Friday.

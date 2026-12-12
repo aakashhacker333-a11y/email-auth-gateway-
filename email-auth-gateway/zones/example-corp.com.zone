@@ -1,0 +1,13 @@
+$ORIGIN example-corp.com.
+$TTL 3600
+@   IN  SOA ns1.example-corp.com. hostmaster.example-corp.com. 2026120101 7200 900 1209600 300
+@   IN  NS  ns1.example-corp.com.
+
+mail                         IN  A     203.0.113.10
+@                            IN  MX    10 mail.example-corp.com.
+
+_dmarc                       IN  TXT   "v=DMARC1; p=reject; adkim=s; aspf=s; pct=100; rua=mailto:dmarc-reports@example-corp.com; ruf=mailto:dmarc-forensics@example-corp.com"
+@                            IN  TXT   "v=spf1 ip4:203.0.113.10/32 ip4:198.51.100.0/24 ip6:2001:db8:1::/48 -all"
+promo-blast.net.             IN  TXT   "v=spf1 ip4:198.51.100.25/32 -all"
+selector1._domainkey         IN  TXT   ( "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0uZQGNz5Pyw/YRGi+XdnkcDeCu2pqpIkLlo0jDNXHctq2acSXbsXBNb9rTgk8b9EgIHAvl5IskbVH/cpR0+B/EULkDWg7uuTFC3vvR0bYUXJTcnOc0wx6QTxHbhEHAmWTOHQZd53LmyA3tj9gJ0mQmy5WSa5WBbIfjdWsEE36Zpi79aX0VqYJrwSOt0U" "mxiViZkZfgBLl4ZaEKZIj56yQBwxmL6Bs6zIOE6Jl8bv9CwHULSbuhWJVhj2LCAJy2qdKbLww2QXyKIuqxcI8O1JG8H6JqM4H7e2fm7MyKiYBYFUJ9X3TbdukKv2KcaGyV92R4Bl6BMHk66yB6fmPQueZwIDAQAB" )
+tp1._domainkey.promo-blast.net. IN  TXT   ( "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA6+qezboprSf1zz1RrHUWPktAJDhC2Q95JP6XSCOBELq6dgMXwprQ9PpuwIZsQESPzDc0pzIqKT1xGPAzMzfbjjI2Ngllh6ChTezY9TkiNS0B6iVjGMUUHITgv9GTrra8/y5EcIzzrH+tV0mJCg9tBolRSyWWUAdh6NLsUB6vt/jsYhAf6n1mgSFd64Vk" "N0V73Aiyi/MyY+MhdybwXBk4zwLoqk26Vq4LFYEBb9xQRxrcrbgx4bXuj6EBhh0ZpYkmmQphJsSGFuBeQ3idtUbKo5J+TgYJlNCZ9pDaiJuWGNIMHUzNZC2j3mmU/8OY83bjJwIIsgYc3OzrwKO5U1CbCQIDAQAB" )

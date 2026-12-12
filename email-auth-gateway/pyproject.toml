@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "email-auth-gateway"
+version = "1.0.0"
+description = "Secure Email Authentication Gateway with SPF, DKIM, DMARC, CLI verifier, and Web Header Analyzer"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn>=0.29.0",
+    "cryptography>=42.0.0",
+    "dkimpy>=1.1.0",
+    "dnspython>=2.6.0",
+    "pydantic>=2.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

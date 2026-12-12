@@ -1,0 +1,58 @@
+{
+  "report_metadata": {
+    "org_name": "Gateway Security Monitor",
+    "policy_domain": "example-corp.com",
+    "published_policy": "v=DMARC1; p=none; adkim=r; aspf=r; pct=100; rua=mailto:dmarc-reports@example-corp.com; ruf=mailto:dmarc-forensics@example-corp.com"
+  },
+  "summary": {
+    "total_messages": 4,
+    "dmarc_pass": 1,
+    "dmarc_fail": 3
+  },
+  "records": [
+    {
+      "scenario": "legitimate_signed",
+      "source_ip": "203.0.113.10",
+      "header_from": "example-corp.com",
+      "spf_result": "pass",
+      "spf_aligned": "True",
+      "dkim_result": "pass",
+      "dkim_aligned": "True",
+      "dmarc_result": "pass",
+      "disposition": "accept"
+    },
+    {
+      "scenario": "spoofed_ip_phish",
+      "source_ip": "192.0.2.99",
+      "header_from": "example-corp.com",
+      "spf_result": "none",
+      "spf_aligned": "False",
+      "dkim_result": "none",
+      "dkim_aligned": "False",
+      "dmarc_result": "fail",
+      "disposition": "monitor"
+    },
+    {
+      "scenario": "tampered_body",
+      "source_ip": "198.18.0.55",
+      "header_from": "example-corp.com",
+      "spf_result": "fail",
+      "spf_aligned": "False",
+      "dkim_result": "fail",
+      "dkim_aligned": "False",
+      "dmarc_result": "fail",
+      "disposition": "monitor"
+    },
+    {
+      "scenario": "unaligned_vendor",
+      "source_ip": "198.51.100.25",
+      "header_from": "example-corp.com",
+      "spf_result": "pass",
+      "spf_aligned": "False",
+      "dkim_result": "pass",
+      "dkim_aligned": "False",
+      "dmarc_result": "fail",
+      "disposition": "monitor"
+    }
+  ]
+}

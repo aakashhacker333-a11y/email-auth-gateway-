@@ -1,0 +1,23 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=example-corp.com;
+ i=@example-corp.com; q=dns/txt; s=selector1; t=1796131306; h=from : to
+ : subject : date : message-id;
+ bh=O+cXBHxCx4iskRe8G+OLaaglZCQoWCAUYY2cwULfHMA=;
+ b=wD0dKE1mdrePCI/wBz5UbVrKQsDbjRbOuQS9b5Q59IkzakPuzDi8wPl2k0x3ojf8bQkR4
+ fCzgDzLolXHO8T6VM2xRilIxydC/NYAtfTEHppoT103LklNcC2mJKxdwK026YbFMm8p4lgn
+ PAVG293dQIaxfd4+rSPBx2+VX3t+zTiPAQBjD2PD37K3Ne0PR00/sjIIc8acL+TvtldOeT6
+ JLMwwrdgGzi6s2HbS9AO4peAY1rC0Zg72/n39Y+vp3s4kNmY+UBoMlBV1O1IAyGfIkPxTgF
+ A4F8m1kj72vsBPW8P/bfCceDqGvxeN61s5iNDoAZnzB5X6mZ7/kCVfbC49Ww==
+Return-Path: <bounce@example-corp.com>
+Received: from mail.example-corp.com (mail.example-corp.com [203.0.113.10]) by mx.receiver.org with ESMTPS; Mon, 01 Dec 2026 12:00:00 +0000
+From: Security Team <security@example-corp.com>
+To: employee@partner-org.com
+Subject: Quarterly Security Update
+Date: Tue, 01 Dec 2026 13:21:46 -0000
+Message-ID: <179613130643.15844.17177512813724145440@example-corp.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hello team,
+Please review the updated MFA policy attached in the portal.
+Regards,
+Security

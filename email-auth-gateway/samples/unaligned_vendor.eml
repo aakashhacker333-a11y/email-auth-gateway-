@@ -1,0 +1,20 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=promo-blast.net;
+ i=@promo-blast.net; q=dns/txt; s=tp1; t=1796131306; h=from : to :
+ subject : date : message-id;
+ bh=BtJTr2xkVbXwsuoSGIjVzlLSkToxYSLLD4tnsQbeqRg=;
+ b=VufkLt7EmL19Yd64faBj2H+kqDgCEysTUwV5e0KVFFKaW+gtSer7y8CsQN1mCsPAtdwQ0
+ Ac/hjX6VdA+aywrD+Tfc34Jbk6UZ9G2gJ9zIMRpbqKGtx5Je+KZu99K3g/5uDbBYEsVFcio
+ Nb3NdtBAzbcTwu1eVwuBHE1icojLIXxtvDPvYDY1S4aVKkc1dYDxikA1owIQEUF9oAqUic0
+ rxDGpSiZ8H7QrPmtWoeogxdy0PH8/g9pKaPyCZ7DkTaulGJcfb/Z34Yis1rURLi9XNtBYp7
+ +uQrM2vpgOdki3wA0NgXGSGLqYjqrfxMzYIkpnKE+nOobhBgc/umzupJE56w==
+Return-Path: <bounces@promo-blast.net>
+Received: from mailer.promo-blast.net (mailer.promo-blast.net [198.51.100.25]) by mx.receiver.org with ESMTPS; Mon, 01 Dec 2026 12:15:00 +0000
+From: Accounts Payable <billing@example-corp.com>
+To: vendor@supplier.net
+Subject: Updated Banking Details
+Date: Tue, 01 Dec 2026 13:21:46 -0000
+Message-ID: <179613130646.15844.11920791250752251332@promo-blast.net>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Please update our remittance bank account immediately.
