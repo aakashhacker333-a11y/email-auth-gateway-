@@ -53,7 +53,7 @@ email-auth-gateway/
 ### 1. Run Phased DMARC Rollout Demo (CLI)
 
 ```powershell
-cd C:\Users\khadk\.gemini\antigravity\scratch\email-auth-gateway
+cd email-auth-gateway
 $env:PYTHONPATH = "src"
 .\.venv\Scripts\python.exe -m email_gateway.cli rollout-demo
 ```
